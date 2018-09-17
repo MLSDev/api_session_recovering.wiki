@@ -12,7 +12,7 @@ use `controller_to_inherit_from`
 
 see `users_table_name` configuration
 
-### Q: how can I configure twillio?
+### Q: how can I configure twilio?
 
 See initializer first.
 
