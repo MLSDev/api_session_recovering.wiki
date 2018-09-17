@@ -11,3 +11,13 @@ use `controller_to_inherit_from`
 ### Q: What if my users are not stored in `users` table? 
 
 see `users_table_name` configuration
+
+### Q: how can I configure twillio?
+
+See initializer first.
+
+Also, its supposed that there are 2 env variables
+
+- TWILIO_SID
+- TWILIO_TOKEN
+
