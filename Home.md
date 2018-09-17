@@ -12,6 +12,10 @@ use `controller_to_inherit_from`
 
 see `users_table_name` configuration
 
+### Q: is there any list of available options to configure?
+
+plz check out [CONFIGURATION](https://raw.githubusercontent.com/MLSDev/api_session_recovering/master/lib/generators/templates/api_session_recovering.rb)
+
 ### Q: how can I configure twilio?
 
 See initializer first.
