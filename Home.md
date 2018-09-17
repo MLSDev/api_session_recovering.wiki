@@ -30,6 +30,5 @@ If u want to see to change layout - see initializer
 If u want to customize email.html.erb itself - generate it using 
 
 ```bash
-rails g api_session_recovering:views
+rails g api_session_recovering:mailers
 ```
-
