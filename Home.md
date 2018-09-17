@@ -21,3 +21,15 @@ Also, its supposed that there are 2 env variables
 - TWILIO_SID
 - TWILIO_TOKEN
 
+### Q: how can I customize restore password email template?
+
+Yes. U can. 
+
+If u want to see to change layout - see initializer
+
+If u want to customize email.html.erb itself - generate it using 
+
+```bash
+rails g api_session_recovering:views
+```
+
